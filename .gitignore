@@ -1,0 +1,6 @@
+data/
+artifacts/
+*.keras
+*.h5
+.venv/
+__pycache__/
